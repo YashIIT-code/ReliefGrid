@@ -216,4 +216,4 @@ Developed as a disaster management solution to improve coordination, reduce resp
 
 ## 📄 License
 
-This project is developed for educational, innovation, and hackathon purposes.
+ReliefGrid is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
